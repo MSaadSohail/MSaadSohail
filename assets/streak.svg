@@ -108,7 +108,7 @@
       <text class="num center frame" x="708.3333333333334" y="118" style="animation: show 100ms linear 2150ms 1">12</text>
       <text class="num center final" x="708.3333333333334" y="118" style="animation: hold 1ms linear 2250ms 1 backwards">12</text>
         <text class="label center" x="708.3333333333334" y="168">LONGEST STREAK</text>
-        <text class="sub center" x="708.3333333333334" y="192" fill="#a78bfa">Apr 7 - Apr 18</text>
+        <text class="sub center" x="708.3333333333334" y="192" fill="#a78bfa">Apr 7, 2026 - Apr 18, 2026</text>
       </g>
       <g class="card" style="animation-delay:400ms">
         <circle class="glow" cx="425" cy="92" r="50" fill="none" stroke="#fb7185" stroke-width="10" filter="url(#soft)"/>
